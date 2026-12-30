@@ -2,7 +2,7 @@
 
 **CineMind is a movie chatbot whose LLM agent answers in two ways: SQL against a local movie table for genre, year and rating questions, and a vector search over plot summaries when you describe the kind of film you want.**
 
-> **Status:** works end to end on a local machine, with accounts, chat, personal lists and a recommendations home screen. Two things are not in the repo and have to be built locally before it starts: the SQLite database and the FAISS index. `requirements.txt` is also missing five packages the code imports (listed below).
+> **Status:** works end to end on a local machine, with accounts, chat, personal lists and a recommendations home screen. Two things are not in the repo and have to be built locally before it starts: the SQLite database and the FAISS index.
 
 ## What it does
 
@@ -57,8 +57,8 @@ backend/
   main.py            FastAPI app: chat, lists CRUD, recommendations, nine tools, two executors
   auth.py            register / login / logout / me, PBKDF2 hashing, session tokens
   movie_lists.json   per-user watchlist, completed and ongoing
-  users.json         user records and active sessions
-  requirements.txt   Python dependencies (incomplete, see below)
+  users.example.json shape of the user store; the real users.json is gitignored
+  requirements.txt   Python dependencies
 agent/
   build_vector_db.py   builds the FAISS index from the CSV
   datasetModify.ipynb  builds movies.db from the CSV
@@ -78,7 +78,7 @@ python build_vector_db.py                       # creates agent/movie_faiss_inde
 
 # 1. backend
 cd ../backend
-pip install -r requirements.txt langchain-huggingface sentence-transformers faiss-cpu langchain-tavily beautifulsoup4
+pip install -r requirements.txt
 echo "GROQ_API_KEY=..." >> ../.env
 echo "TAVILY_API_KEY=..." >> ../.env
 uvicorn main:app --reload --port 8000
@@ -89,14 +89,10 @@ npm install
 npm run dev      # http://localhost:5173
 ```
 
-One path has to be fixed first on any machine that is not his: `backend/main.py:106` reassigns `DB_PATH` to a hardcoded Windows path (`C:\Users\Admin\Documents\AIchatbotproject\agent\movies.db`), overriding the portable path computed at line 29. Delete that line and the SQL tools use the repo's own database.
-
 ## Known gaps
 
 - `movies.db`, `movie_faiss_index/` and the source CSV are gitignored, so the project cannot run from a clone alone, and the backend crashes at import without the index.
-- `requirements.txt` omits `langchain-huggingface`, `sentence-transformers`, `faiss-cpu`, `langchain-tavily` and `beautifulsoup4`, all of which the code imports.
-- `backend/main.py:106` hardcodes a Windows database path, as above.
-- `backend/users.json` is committed and contains real password hashes and salts for demo accounts, plus live session tokens. It should be gitignored.
+- `backend/users.json` is gitignored and not in the repo. `backend/auth.py` creates it empty on first run, so accounts start from nothing; `users.example.json` only shows the shape of the file.
 - No tests and no evaluation harness. Behaviour is checked by talking to it.
 - The trailer tool scrapes YouTube and falls back to a fixed video id when the scrape fails, so a failed lookup still renders a trailer card.
 - `agent/agent.ipynb` is the earlier prototype (two tools, ReAct, `llama-3.3-70b-versatile`); `backend/main.py` is the app.
