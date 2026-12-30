@@ -7,3 +7,4 @@ __pycache__/
 /agent/movies.db
 /agent/movie_faiss_index/
 PROJECT_SUMMARY.md
+/backend/users.json

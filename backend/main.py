@@ -103,8 +103,6 @@ llm = ChatGroq(
     model_name="openai/gpt-oss-120b",
 )
 
-DB_PATH = "C:\\Users\\Admin\\Documents\\AIchatbotproject\\agent\\movies.db"
-
 # FAISS vector store initialization for RAG semantic search
 FAISS_INDEX_PATH = os.path.abspath(os.path.join(os.path.dirname(__file__), "../agent/movie_faiss_index"))
 embeddings = HuggingFaceEmbeddings(model_name="all-MiniLM-L6-v2")

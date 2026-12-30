@@ -7,3 +7,8 @@ langchain-core
 langchain-classic
 pydantic
 tavily-python
+langchain-huggingface
+sentence-transformers
+faiss-cpu
+langchain-tavily
+beautifulsoup4
