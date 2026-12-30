@@ -1,1 +1,9 @@
 .env
+/diagrams
+Diagrams.md
+__pycache__/
+*.py[cod]
+/agent/moviess.csv
+/agent/movies.db
+/agent/movie_faiss_index/
+PROJECT_SUMMARY.md

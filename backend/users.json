@@ -1,0 +1,43 @@
+{
+  "users": {
+    "user_c3d42f1d9d63": {
+      "id": "user_c3d42f1d9d63",
+      "username": "cinemafan",
+      "email": "fan@example.com",
+      "password_hash": "c5ad078a059ffa8a0c109b46e3073324f6133e63adc33634eb14e42ffccd3e35",
+      "salt": "678eca9f8cc138e51b541300928b2114",
+      "created_at": "2026-07-26T15:27:29.845783Z"
+    },
+    "user_33a55b5317a6": {
+      "id": "user_33a55b5317a6",
+      "username": "testuser",
+      "email": "test@example.com",
+      "password_hash": "33e1ae27d8df227c04fbd23c4a6ce1f100e703a3db69680de438e94150b4efe9",
+      "salt": "3ed63582d35ff4af03f8aaeec174f884",
+      "created_at": "2026-07-26T15:28:17.591938Z"
+    },
+    "user_62a3c1aee20f": {
+      "id": "user_62a3c1aee20f",
+      "username": "aii",
+      "email": "ai@gmail.com",
+      "password_hash": "b1af174e5cde9c4566ad8786f97940611c59dd82db59601693be256008ce4aae",
+      "salt": "4441554afaaa8b3e9c37d04d427f2147",
+      "created_at": "2026-07-26T15:30:21.386385Z"
+    },
+    "user_2071e4c28a82": {
+      "id": "user_2071e4c28a82",
+      "username": "manas",
+      "email": "manas@gmail.com",
+      "password_hash": "a4552ecdc6cf6c74cb8483c09a35de85cfe1e06b06e8fbbbf2c9326ae3996b1a",
+      "salt": "5f628ff869857c55a770966429daa486",
+      "created_at": "2026-09-23T06:06:02.510535Z"
+    }
+  },
+  "sessions": {
+    "497b1b3d4959c1335ecf5946ba4cade17364c89647aaacb89a69a0dfa0582551": "user_c3d42f1d9d63",
+    "a9a84704f967203d4b9ed39708839c8eebe208acafa842381f7f119fe3e6a090": "user_c3d42f1d9d63",
+    "d8c9d148012f24a243009997aa205cad25116c166b5005246e2e23978d51c970": "user_33a55b5317a6",
+    "3c6e753e1ee95be2107286751eefad5e5aecce88e29de721ecbb9732cf821d6c": "user_33a55b5317a6",
+    "a4d652c69dcaf3b2e13fb5332ccb2df54c930294d197cb8ce13200e3e3919986": "user_2071e4c28a82"
+  }
+}

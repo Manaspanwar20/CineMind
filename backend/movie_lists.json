@@ -1,18 +1,45 @@
 {
-  "watchlist": [
-    {
-      "title": "The Avengers",
-      "added_at": "2026-07-22T17:20:56.593607"
-    },
-    {
-      "title": "Conjuring",
-      "added_at": "2026-07-22T17:21:04.130852"
-    },
-    {
-      "title": "Titanic",
-      "added_at": "2026-07-22T17:21:08.393608"
-    }
-  ],
-  "completed": [],
-  "ongoing": []
+  "_default": {
+    "watchlist": [
+      {
+        "title": "Avengers Endgame",
+        "added_at": "2026-08-01T13:03:11.073078"
+      }
+    ],
+    "completed": [
+      {
+        "title": "Thor Ragnarok",
+        "added_at": "2026-08-01T13:17:06.895444"
+      }
+    ],
+    "ongoing": []
+  },
+  "user_62a3c1aee20f": {
+    "watchlist": [
+      {
+        "title": "Titanic",
+        "added_at": "2026-09-22T22:06:07.231696"
+      }
+    ],
+    "completed": [],
+    "ongoing": []
+  },
+  "user_2071e4c28a82": {
+    "watchlist": [
+      {
+        "title": "John Wick",
+        "added_at": "2026-09-23T11:42:22.731835"
+      },
+      {
+        "title": "It",
+        "added_at": "2026-09-23T12:34:02.131073"
+      },
+      {
+        "title": "Atlas",
+        "added_at": "2026-09-23T12:40:26.230260"
+      }
+    ],
+    "completed": [],
+    "ongoing": []
+  }
 }
